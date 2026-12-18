@@ -1,0 +1,15 @@
+# local environment
+.venv/
+__pycache__/
+*.pyc
+config.json
+
+# demos, renders and scratch work
+/demos/
+/output/
+/media/
+/showcase/
+*.dem
+*.rar
+*.mp4
+*.webm

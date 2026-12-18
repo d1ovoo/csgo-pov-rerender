@@ -1,0 +1,8 @@
+{
+  "server_dir": "C:/csgo-ds",
+  "hlae_dir": "C:/hlae",
+  "default_skins": {
+    "AK-47": "Redline",
+    "AWP": {"skin": "Asiimov", "wear": 0.05}
+  }
+}
